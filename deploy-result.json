@@ -46,11 +46,11 @@
       "creditWei": "250000000000000000"
     },
     "execution": {
-      "status": "EXECUTED (berulang, otonom)",
-      "paymentsMade": 2,
-      "payeeBalanceAfter": "50000000",
-      "allowanceRemaining": "25000000",
-      "executionCreditRemaining": "230000000000000000",
+      "status": "EXECUTED (siklus penuh selesai, otonom)",
+      "paymentsMade": 3,
+      "payeeBalanceAfter": "75000000",
+      "allowanceRemaining": "0",
+      "executionCreditRemaining": "210000000000000000",
       "planState": "ACTIVE",
       "paymentExecutedLogs": [
         {
@@ -60,9 +60,13 @@
         {
           "tx": "0x63cf0799958f741a6d42c67058dee740e7bc1b70fbe902614492a6ce0c345a03",
           "block": 12228021
+        },
+        {
+          "tx": "0xdba5dafcc2dcd1346baff97b15f88300a946efbd24afe76082ab4d452730b296",
+          "block": 12228030
         }
       ],
-      "note": "Pembayaran ke-3 (terakhir sesuai cap) jatuh tempo berikutnya; sesudah cap habis rencana berhenti tertib."
+      "note": "Seluruh siklus hidup rencana selesai sendiri: 3/3 pembayaran tereksekusi, cap allowance habis PERSIS di 0 (vault menolak pemicu ke-4 \u2014 nol kelebihan bayar), kredit eksekusi terdebit 4x0,01 (3 eksekusi + 1 pemicu yang ditolak vault karena cap habis; cermin RSC tidak membawa sisa cap \u2014 catatan desain v2, penegakan vault terbukti utuh)."
     }
   }
 }

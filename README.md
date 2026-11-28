@@ -18,11 +18,12 @@ Built for the **Reactive Network Omni Chain Buildathon** (DoraHacks), track **"S
 | `AutoPayVault` (funds + executor) | Sepolia | `0xaA62b8B7ad8bE8c49262b4D33F0700aACFbe4D31` |
 | `MockERC20` "tUSDC" (demo token) | Sepolia | `0xbE28725548f899F1e9322Be1DB8A8485014129ce` |
 
-**Live proof — a plan that paid by itself.** Demo plan #1: pay **25 tUSDC every 60 s**, lifetime cap 75 tUSDC, funded with a 0.25 lREACT execution credit. With no further human action, the first two payments executed autonomously:
+**Live proof — a plan that paid by itself, to completion.** Demo plan #1: pay **25 tUSDC every 60 s**, lifetime cap 75 tUSDC, funded with a 0.25 lREACT execution credit. With no further human action, the plan ran its **full lifecycle**:
 
 - `PaymentExecuted` #1 — Sepolia tx `0xf50cc85974f2b9424031a2b7a2300620f8142d5177d6269bb6d77025db5be13d` (block 12228012)
 - `PaymentExecuted` #2 — Sepolia tx `0x63cf0799958f741a6d42c67058dee740e7bc1b70fbe902614492a6ce0c345a03` (block 12228021)
-- Payee balance 0 → **50 tUSDC**; vault `paymentsMade = 2`; execution credit debited exactly 0.01 lREACT per execution (0.25 → 0.23), as designed.
+- `PaymentExecuted` #3 — Sepolia tx `0xdba5dafcc2dcd1346baff97b15f88300a946efbd24afe76082ab4d452730b296` (block 12228030)
+- Payee balance 0 → **75 tUSDC**; vault `paymentsMade = 3/3`; allowance remaining **exactly 0** — a fourth trigger was rejected by the vault (`AllowanceExceeded`), so the cap held with zero overpayment. Execution credit: 0.25 → 0.21 lREACT (0.01 debited per trigger, including the rejected one — the scheduler's mirror does not track the remaining cap; the vault's enforcement is the guarantee, and it held).
 
 Full machine-readable evidence: [`deploy-result.json`](deploy-result.json). The mechanism was first proven end-to-end with a minimal spike ([`spike-result.json`](spike-result.json): Ping on Sepolia → `react()` on Lasna → callback delivered back on Sepolia).
 
@@ -102,4 +103,4 @@ Solidity 0.8.29 · Foundry · official `reactive-lib-omni` (imports via the `@re
 
 ## Status
 
-Live on Lasna + Sepolia testnets; demo plan executing autonomously. Submitted to the Reactive Omni Chain Buildathon on DoraHacks (deadline 6 Dec 2026).
+Live on Lasna + Sepolia testnets; the demo plan ran its full lifecycle autonomously (3/3 payments, cap exhausted exactly). Being submitted to the Reactive Omni Chain Buildathon on DoraHacks (deadline 6 Dec 2026).
