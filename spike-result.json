@@ -1,0 +1,36 @@
+{
+  "wallet": "0x75B1Ef9cFEb617e960a2AE4551Cc01bf2522111b",
+  "steps": {
+    "emitter": {
+      "address": "0x1969ac9a8d90c79C752DB2301cCedCB0570c208A",
+      "deployTx": "0xa2532d7431815d52fcab12b22ae90ebea8c46dc3c8503ab03e021cffd15894cc"
+    },
+    "faucet": {
+      "tx": "0x64c4984e7286258d43a75b514b7f092d57f3e392b2a2f0943e61f6447ddc1e8f",
+      "lasnaBalanceAfter": "5250000000000000000"
+    },
+    "rsc": {
+      "address": "0x1969ac9a8d90c79c752db2301ccedcb0570c208a",
+      "deployTx": "0xe486eadc523d1faa172439bebc928fd8390fa35f61c2a3fb2cad2d3d59f1bbf8",
+      "fundedWei": "2000000000000000000"
+    },
+    "callback": {
+      "address": "0x97c7ff6ba1D8E00120b1fd03f93cdd4271Ab7d14",
+      "deployTx": "0x82f000bd9e734edfdb991d2ec58eaa5ec264e253e028ca656efd7642648a716d",
+      "fundedWei": "10000000000000000"
+    },
+    "setRecipient": {
+      "tx": "0x53d2bd602decf03e3ec1b69a24e7014774c0a15f1888d485b5348b0ab65bdc71"
+    },
+    "ping": {
+      "tx": "0xa54d123c4299d3213992071567c53c364007b156f7f0c11d7ea5769f008907ea",
+      "block": 12227966,
+      "value": "42"
+    },
+    "callbackDelivery": {
+      "status": "DELIVERED",
+      "tx": "0x6d7cce79599106bd2e116528c00f622688950fef226bdfa3bfe96eb568f716be",
+      "block": 12227968
+    }
+  }
+}

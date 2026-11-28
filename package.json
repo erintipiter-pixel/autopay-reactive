@@ -1,0 +1,20 @@
+{
+  "name": "autopay-reactive",
+  "version": "1.0.0",
+  "description": "AutoPay Reactive \u2014 recurring payments & allowance engine on Reactive Network (Lasna) + Ethereum Sepolia",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "spike": "node script/deploy-spike.mjs",
+    "deploy": "node script/deploy-autopay.mjs",
+    "verify": "node script/verify-autopay.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ethers": "^6.17.0"
+  }
+}

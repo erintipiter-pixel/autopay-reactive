@@ -1,0 +1,68 @@
+{
+  "project": "AutoPay Reactive \u2014 DoraHacks Reactive Omni Buildathon",
+  "deployed_at": "2026-11-28",
+  "wallet": "0x75B1Ef9cFEb617e960a2AE4551Cc01bf2522111b",
+  "steps": {
+    "rsc": {
+      "chain": "Lasna (Reactive, 5318007)",
+      "address": "0x97c7ff6ba1D8E00120b1fd03f93cdd4271Ab7d14",
+      "deployTx": "0x708a9bb28b5094683527e2fef3e637ccf56b2fba34bb450c65552b83fd05e456",
+      "fundedWei": "2000000000000000000",
+      "cronTopic0": "0xb49937fb8970e19fd46d48f7e3fb00d659deac0347f79cd7cb542f0fc1503c70",
+      "cron": "Cron100 (~100 blok)"
+    },
+    "token": {
+      "chain": "Sepolia",
+      "address": "0xbE28725548f899F1e9322Be1DB8A8485014129ce",
+      "deployTx": "0xa9b7ac9f62d0330c20bf33c9be168afbf5b8e660547dfeacaf2d66dfb5b26dde",
+      "symbol": "tUSDC",
+      "decimals": 6
+    },
+    "vault": {
+      "chain": "Sepolia",
+      "address": "0xaA62b8B7ad8bE8c49262b4D33F0700aACFbe4D31",
+      "deployTx": "0x2a890eb64fdd159da113866d93e9c7e5e48d682fbc1c6af81437fda5fdabefb7",
+      "fundedWei": "20000000000000000",
+      "fundTx": "0x49d24fb59d688def34953f0e05719103a875a70e8f9e9991d7ed2dd581a2ba23"
+    },
+    "setVault": {
+      "tx": "0x0189357f6151a83e456609a944d40d9b6b2e257a6ae933d2ce9ac3c025d2f0db"
+    },
+    "plan": {
+      "planId": "1",
+      "createTx": "0x4722a0b4e4d2a99b646df6f6822dbd00192eb27d6c9cb843a489e39793f54626",
+      "payer": "0x75B1Ef9cFEb617e960a2AE4551Cc01bf2522111b",
+      "payee": "0x36384443492a0c408edea15ce3f463f2b8989c03",
+      "amount": "25000000",
+      "interval": "60",
+      "cap": "75000000",
+      "deposit": "200000000"
+    },
+    "planRegistered": {
+      "status": "OK"
+    },
+    "fundPlan": {
+      "tx": "0x229e034310226eab03c0ba8f08f4b56e9be24feba6b538ba9927bf171e2c1466",
+      "creditWei": "250000000000000000"
+    },
+    "execution": {
+      "status": "EXECUTED (berulang, otonom)",
+      "paymentsMade": 2,
+      "payeeBalanceAfter": "50000000",
+      "allowanceRemaining": "25000000",
+      "executionCreditRemaining": "230000000000000000",
+      "planState": "ACTIVE",
+      "paymentExecutedLogs": [
+        {
+          "tx": "0xf50cc85974f2b9424031a2b7a2300620f8142d5177d6269bb6d77025db5be13d",
+          "block": 12228012
+        },
+        {
+          "tx": "0x63cf0799958f741a6d42c67058dee740e7bc1b70fbe902614492a6ce0c345a03",
+          "block": 12228021
+        }
+      ],
+      "note": "Pembayaran ke-3 (terakhir sesuai cap) jatuh tempo berikutnya; sesudah cap habis rencana berhenti tertib."
+    }
+  }
+}
